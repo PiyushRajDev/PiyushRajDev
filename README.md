@@ -3,12 +3,21 @@
 </p>
 
 <p align="center">
-  <strong>BACKEND SYSTEMS · REAL-TIME INFRASTRUCTURE · VOICE AI</strong>
+  <strong>AI AGENTS · DATA INTEGRATIONS · BACKEND SYSTEMS · VOICE AI</strong>
 </p>
 
-I'm a Backend Developer, building backend systems and real-time products. I care about what happens beneath the interface: transport, state transitions, latency budgets, failure modes and the engineering decisions that make systems reliable.
+I'm a software engineer building AI agents, data integrations and real-time backend systems. I care about what happens beneath the interface: messy input data, state transitions, latency budgets, failure modes and checking the numbers before anyone relies on them.
 
 ## Selected work
+
+### [GST Recon Agent](https://github.com/PiyushRajDev/gst-recon-agent)
+
+Compares a company's purchase books with its GSTR-2B tax statement, shows how much tax credit is at risk and why, and lets a finance team ask questions through a Claude agent.
+
+- Reads Tally XML, CSV, Excel and GSTR-2B JSON, cleans messy columns, dates and amounts, and lists the rows it cannot read.
+- Matching is done in SQL, not by AI. On 10 held-out synthetic datasets (10,179 documents) it paired and labelled 99.96% correctly.
+- The agent has read-only tools, and code checks every rupee figure in its answers against the data.
+- Python, FastAPI, pandas and SQLite, with a REST API, Docker and CI.
 
 ### [Vāk](https://github.com/PiyushRajDev/vak) · [Live demo](https://vak-amber.vercel.app/)
 
@@ -46,23 +55,26 @@ A 2D space where people build a room, walk around it together and talk over live
 
 ## Engineering interests
 
+- AI agents on business data: tool use, guardrails and checking AI answers in code
+- Finance integrations: Tally, GSTR-2B, Excel and CSV data, with cleaning, invoice matching and reconciliation
 - Real-time audio and voice systems: streaming STT/TTS, WebSockets, WebRTC and low-latency pipelines
 - Backend and distributed systems: concurrency, state management, queues, caching and failure handling
 - Systems observability: tracing, latency analysis, debugging and performance measurement
-- Building and shipping products end to end
+- Forward deployed engineering: working with users to find the real problem, then building and shipping the answer end to end
 
 ## Stack
 
 | Area | Tools |
 |---|---|
+| **AI** | Claude API (tool use), speech recognition, translation and speech synthesis APIs |
 | **Languages** | TypeScript, JavaScript, Python, SQL, C++. Learning Go |
-| **Backend** | Node.js, Express, NestJS, FastAPI, WebSockets |
+| **Backend** | Node.js, Express, NestJS, FastAPI, REST APIs, WebSockets |
 | **Frontend** | React, Next.js |
-| **Data** | PostgreSQL, Prisma, Redis, BullMQ, Elasticsearch |
+| **Data** | PostgreSQL, SQLite, pandas, Prisma, Redis, BullMQ, Elasticsearch |
 | **Infrastructure** | Linux, Docker, GitHub Actions |
 
 ## Contact
 
 [Portfolio](https://piyushrajdev.github.io) · [LinkedIn](https://www.linkedin.com/in/piyush07raj/) · [Email](mailto:piyush.705039@gmail.com)
 
-Open to backend, platform and software engineering roles.
+Open to forward deployed engineer (FDE), AI engineering, backend and software engineering roles.
