@@ -55,14 +55,14 @@ A 2D space where people build a room, walk around it together and talk over live
 
 | Area | Tools |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Go, Python, C++ |
-| **Backend** | Node.js, Express, FastAPI |
+| **Languages** | TypeScript, JavaScript, Python, SQL, C++. Learning Go |
+| **Backend** | Node.js, Express, NestJS, FastAPI, WebSockets |
 | **Frontend** | React, Next.js |
-| **Data** | PostgreSQL, Redis, MongoDB, Prisma |
-| **Infrastructure** | Linux, Docker, Kubernetes, AWS, GitHub Actions, Jenkins |
+| **Data** | PostgreSQL, Prisma, Redis, BullMQ, Elasticsearch |
+| **Infrastructure** | Linux, Docker, GitHub Actions |
 
 ## Contact
 
-[Portfolio](https://piyushrajdev.github.io) · [Email](mailto:piyush.705039@gmail.com)
+[Portfolio](https://piyushrajdev.github.io) · [LinkedIn](https://www.linkedin.com/in/piyush07raj/) · [Email](mailto:piyush.705039@gmail.com)
 
 Open to backend, platform and software engineering roles.
