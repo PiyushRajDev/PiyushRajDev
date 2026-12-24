@@ -14,7 +14,7 @@ I'm a Backend Developer, building backend systems and real-time products. I care
 
 Real-time multilingual voice rooms. Everyone speaks their own language and hears other participants re-spoken in the language they chose, while original and translated captions keep the conversation visible.
 
-- Streaming pipeline: microphone → Gnani Prisma speech recognition → translation → Gnani Timbre speech synthesis → listener playback.
+- Streaming pipeline: microphone → Gnani Prisma speech recognition → Sarvam translation → Gnani Timbre speech synthesis → listener playback.
 - Node.js + WebSockets backend with a Vite/React frontend.
 - Supports 10 Indian languages plus English.
 
@@ -24,11 +24,25 @@ Real-time multilingual voice rooms. Everyone speaks their own language and hears
 
 ### [OASIX](https://github.com/PiyushRajDev/Oasix) · [oasix.in](https://oasix.in)
 
-An autonomous AI marketing operator that spots Instagram Reels trend opportunities for a brand's market and acts on them, starting with fashion brands in India.
+An early-stage AI marketing operator, meant to spot Instagram Reels trends for fashion brands in India and act on them. The product site and waitlist are live, and the product itself is in development.
 
-### [SkillLighthouse](https://github.com/PiyushRajDev/slh_demo) · [Demo](https://slh-demo.vercel.app)
+### [SkillLighthouse](https://github.com/PiyushRajDev/slh)
 
-A proof-of-work platform for student developers. It brings projects, coding challenges, peer feedback and skill evidence together so hiring can look beyond resumes.
+Scores how ready a student developer is for engineering jobs, from their GitHub projects and coding profiles. The score comes from fixed rules, not an AI model, so it can be explained and reproduced.
+
+- Analyses repositories in several languages through a BullMQ and Redis job queue, with retries and handling for GitHub's rate limits.
+- TypeScript monorepo: Next.js frontend, REST API, background workers and a tested scoring engine on Postgres.
+
+### [StyleSense](https://github.com/PiyushRajDev/trendy)
+
+Fashion search and recommendations with NestJS, Postgres, Elasticsearch and Redis Streams.
+
+- Found that the stream consumer's blocking read was holding up every cache request on the same Redis connection. A separate connection cut local cache reads from 1,958 ms to about 1 ms.
+- Failed events are retried or moved to a dead-letter stream, tested against real Redis and Postgres.
+
+### [Metaspace](https://github.com/PiyushRajDev/metaspace)
+
+A 2D space where people build a room, walk around it together and talk over live audio and video. The server checks every move. Built with PixiJS, WebSockets, LiveKit and Postgres.
 
 ## Engineering interests
 
